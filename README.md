@@ -62,7 +62,7 @@
 
 <div align="center">
 
-[![LeetCode stats and 52-week submission heatmap for Hari_0347](https://leetcard.jacoblin.cool/Hari_0347?theme=dark&ext=heatmap)](https://leetcode.com/u/Hari_0347/)
+[![LeetCode submission heatmap for Hari_0347](https://leetcode-calander-svg.vercel.app/Hari_0347)](https://leetcode.com/u/Hari_0347/)
 
 </div>
 
